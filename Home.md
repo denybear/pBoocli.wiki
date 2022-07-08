@@ -32,3 +32,9 @@ Envisioned architecture is described below.
 SD Card is explained here.
 
 
+# Proof-of-concept validation
+Validation of SD card reading/writing in real-time.
+
+
+
+
