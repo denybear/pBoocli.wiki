@@ -26,4 +26,9 @@ Here are the main functionalities of boocli:
 * all this working on a raspberry PI pico
 
 
+# Architecture
+Envisioned architecture is described below.
+
+SD Card is explained here.
+
 
