@@ -1,4 +1,4 @@
-# Can we handle real-time simultaneous writing of audio data into 6 distinct files, and reading of audio data out of a file, 48000 times per second?
+# Can we handle real-time simultaneous writing of 6 tracks and reading of 1 track?
 ## Test description
 We want to test:
 * writing to 6 files (6 audio tracks in record mode; we assume writing is slower than reading)
